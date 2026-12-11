@@ -1,0 +1,29 @@
+﻿# Frontend dependencies
+node_modules/
+frontend/node_modules/
+
+# Build folders
+frontend/dist/
+backend/target/
+dist/
+build/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Java
+*.class
+*.jar
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Windows and system files
+Thumbs.db
+.DS_Store
